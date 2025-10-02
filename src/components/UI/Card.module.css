@@ -1,0 +1,29 @@
+.card {
+  background: white;
+  border-radius: 0.75rem;
+  border: 1px solid var(--border-color);
+  box-shadow: var(--shadow-sm);
+  transition: all var(--transition-normal);
+}
+
+.cardHover:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
+  border-color: var(--primary-color);
+}
+
+.paddingDefault {
+  padding: 1.5rem;
+}
+
+.paddingSmall {
+  padding: 1rem;
+}
+
+.paddingLarge {
+  padding: 2rem;
+}
+
+.paddingNone {
+  padding: 0;
+}
